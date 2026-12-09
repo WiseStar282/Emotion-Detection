@@ -1,6 +1,6 @@
 streamlit
 streamlit-webrtc
-opencv-python-headless
+opencv-contrib-python-headless==4.11.0.86
 av
 numpy
 Pillow
