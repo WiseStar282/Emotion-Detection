@@ -1,0 +1,8 @@
+streamlit
+streamlit-webrtc
+opencv-python-headless
+av
+numpy
+Pillow
+torch
+transformers
